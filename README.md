@@ -12,7 +12,11 @@ A minimalist monochrome task reminder app built with Flutter and Android local n
 
 ## Download & Install (Android)
 
-Open the latest release on the **Releases** page, download `duly-v1.0.0.apk`, and tap it on your Android device to install (allow **Install unknown apps** when prompted).
+Download the APK matching your device and tap it to install (allow **Install unknown apps** when prompted, then allow notification permission so reminders fire on time):
+
+- **Modern Android phones (recommended):** [duly-v1.0.0-arm64-v8a.apk](https://github.com/Jeremiah2003/duly/raw/releases/duly-v1.0.0-arm64-v8a.apk) (18.5 MB)
+- **Older 32-bit Android phones:** [duly-v1.0.0-armeabi-v7a.apk](https://github.com/Jeremiah2003/duly/raw/releases/duly-v1.0.0-armeabi-v7a.apk) (16.2 MB)
+- **Emulators / x86 devices:** [duly-v1.0.0-x86_64.apk](https://github.com/Jeremiah2003/duly/raw/releases/duly-v1.0.0-x86_64.apk) (19.8 MB)
 
 ## Build from Source
 
